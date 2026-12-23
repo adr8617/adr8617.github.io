@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.adr8617.chromacamfx",
+      "sha256_cert_fingerprints": [
+        "06:E4:A8:F9:09:7F:02:D9:31:96:71:F6:60:22:28:8C:62:02:71:3B:E6:C8:EB:F4:3B:6C:6C:C6:FF:F6:C8:58"
+      ]
+    }
+  }
+]
